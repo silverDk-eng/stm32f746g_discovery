@@ -1,0 +1,5 @@
+*.d
+*.o
+*.su
+*cy
+STM32CubeIDE/Debug/*
